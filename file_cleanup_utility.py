@@ -25,7 +25,7 @@ ROOTS = (
 )
 
 LOG_FILE = config.APP_DIR / 'cleanup.log'
-DELETE_EMPTY_DIRECTORIES = False  # safer default
+DELETE_EMPTY_DIRECTORIES = True  # safer default
 
 
 # ----------------------------
