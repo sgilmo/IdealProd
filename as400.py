@@ -578,10 +578,9 @@ def get_emps() -> list[EmployeeRow]:
     if not records:
         raise ValueError("AS400 returned no employee records")
 
-    employees = [
-        (clock, name, 'ENG' if clock in engineers else 'DEF')
-        for clock, name, _ in records
-    ]
+    employees: list[EmployeeRow] = []
+    for clock, name, _ in records:
+        employees.append((clock, name, 'ENG' if clock in engineers else 'DEF'))
     employees.append(('9999', 'ELMER J FUDD', 'ENG'))
     return employees
 
