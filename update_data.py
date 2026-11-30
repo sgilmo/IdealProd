@@ -540,7 +540,7 @@ def _clean_string_columns(df) -> pd.DataFrame:
         returned if no object-type columns are present.
     :rtype: pd.DataFrame
     """
-    string_cols = df.select_dtypes(include=['object']).columns
+    string_cols = df.select_dtypes(include='object').columns
     if not len(string_cols):
         return df
 
@@ -962,10 +962,7 @@ def main():
     except Exception as e:
         print(f"Error in main: {e}")
     finally:
-        # Close the connection
-        if 'conn_sql' in globals():
-            as400.conn_sql.close()
-            as400.engine.dispose()
+        as400.engine.dispose()
     return
 
 if __name__ == '__main__':
