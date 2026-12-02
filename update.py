@@ -25,6 +25,7 @@ import pyodbc
 import common_funcs
 import logging
 from timeit import default_timer as timer
+from typing import TypedDict
 from sql_funcs import CONNECTION_STRING, engine
 
 # Setup Logging
@@ -49,8 +50,18 @@ BASE_FTP_PATH = config.FTP_ROOT / 'acmlogs'
 ACM_DESTINATION_PATH = config.ACM_BAD_SCREWS_PATH
 FASTLOK_BASE_PATH = config.FASTLOK_IMAGES_PATH
 
+class CameraFilePath(TypedDict):
+    source_suffix: str
+    destination: Path
+
+
+class CameraMachineConfig(TypedDict):
+    machines: tuple[str, ...]
+    file_paths: list[CameraFilePath]
+
+
 # Machine configurations for machines with cameras
-MACHINE_CONFIGS = {
+MACHINE_CONFIGS: dict[str, CameraMachineConfig] = {
     'acm': {
         'machines': ('LACM384', 'ACM357', 'LACM386', 'ACM372', 'LACM383', 'LACM391',
                      'ACM366', 'LACM382', 'LACM381', 'ACM362', 'LACM390', 'ACM374',

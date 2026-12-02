@@ -130,5 +130,3 @@ dmypy.json
 
 # PyCharm project files
 .idea/
-/.idea/dataSources.xml
-/.idea/db-forest-config.xml
