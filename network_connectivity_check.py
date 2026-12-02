@@ -43,7 +43,7 @@ class NetworkDevice:
 class NetworkChecker:
     """Handles network connectivity checking operations."""
 
-    def __init__(self, config_file: str = config.APP_DIR / 'network_devices.json'):
+    def __init__(self, config_file: str = config.APP_DIR / "Json Files" / 'network_devices.json'):
         self.config_file = Path(config_file)
         self.devices: List[NetworkDevice] = []
         self.ping_count = 1
