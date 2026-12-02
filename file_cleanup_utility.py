@@ -24,7 +24,7 @@ ROOTS = (
     config.FASTLOK_IMAGES_PATH / 'Good',
 )
 
-LOG_FILE = config.APP_DIR / 'cleanup.log'
+LOG_FILE = config.APP_DIR / "Logs" / 'cleanup.log'
 DELETE_EMPTY_DIRECTORIES = True  # safer default
 
 

@@ -20,7 +20,7 @@ logging.basicConfig(
     level=logging.INFO,
     format='%(asctime)s - %(levelname)s - %(message)s',
     handlers=[
-        logging.FileHandler(config.APP_DIR / 'network_check.log'),
+        logging.FileHandler(config.APP_DIR / "Logs" / 'network_check.log'),
         logging.StreamHandler()
     ]
 )
