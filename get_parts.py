@@ -224,7 +224,7 @@ def main():
     # Define file paths
     old_part_filename = 'parts.csv'
     new_part_filename = 'parts_clamps.csv'
-    json_file = config.APP_DIR / 'acm_map.json'
+    json_file = config.APP_DIR / "Json Files" / 'acm_map.json'
     parthistpath = config.FTP_ROOT / 'acmparts' / 'history'
     part_folder = config.FTP_ROOT / 'acmparts'
     maintpath = config.MACH_ROOT / 'MAINT'
