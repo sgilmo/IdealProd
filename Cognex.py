@@ -36,7 +36,6 @@ def set_camera_job(host, job_name):
     command = job_name + "\r\n"        # Replace with the command you want to send
     user = "admin"
     tn = telnet_connect(host, port)
-    temp = tn.read_until(b"\n").decode('utf-8')
     telnet_user = user+'\r\n'
     tn.write(telnet_user.encode('ascii')) # the user name is admin
     tn.write("\r\n".encode('ascii')) # there is no password - just return - now logged in
